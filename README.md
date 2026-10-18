@@ -136,9 +136,9 @@ mindmap
 
 أنا متاح دائمًا للفرص الوظيفية المتميزة، المشاريع الاستشارية، وبناء الأنظمة المتكاملة:
 
-* **البريد الإلكتروني الأساسي**: [shishtawyhima@gmail.com](mailto:shishtawyhima@gmail.com)
-* **البريد الهندسي**: [elshishtawy.dev@gmail.com](mailto:elshishtawy.dev@gmail.com)
-* **الهاتف / واتساب**: [+20 122 307 0571](https://wa.me/201223070571) / [+20 102 604 0827](https://wa.me/201026040827)
+* **البريد الإلكتروني**: [shishtawyhima@gmail.com](mailto:shishtawyhima@gmail.com)
+* **الهاتف / واتساب**: [+20 122 307 0571](https://wa.me/201223070571)
+* **الموقع ومسقط الرأس**: المحلة الكبرى، الغربية، مصر
 * **الموقع الشخصي**: [https://ibrahimelshishtawy.github.io](https://ibrahimelshishtawy.github.io)
 * **حساب GitHub**: [@IbrahimElshishtawy](https://github.com/IbrahimElshishtawy)
 * **حساب LinkedIn**: [Ibrahim Elshishtawy](https://linkedin.com/in/ibrahim-elshishtawy)

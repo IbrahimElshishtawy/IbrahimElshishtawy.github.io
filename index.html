@@ -244,7 +244,7 @@
             </a>
             <a href="tel:+201223070571" class="inline-flex items-center gap-1.5 text-xs text-slate-300 hover:text-white transition-colors py-1 px-3 rounded-full bg-white/[0.03] border border-white/[0.06] hover:border-cyan-500/30" title="Direct Phone">
               <i class="fas fa-phone-alt text-emerald-400 text-[10px]" aria-hidden="true"></i>
-              <span>+20 122 307 0571</span>
+              <span dir="ltr" class="font-mono">+20 122 307 0571</span>
             </a>
             <a href="https://wa.me/201223070571" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs text-slate-300 hover:text-emerald-300 transition-colors py-1 px-3 rounded-full bg-white/[0.03] border border-white/[0.06] hover:border-emerald-500/30" title="WhatsApp Chat">
               <i class="fab fa-whatsapp text-emerald-400 text-[10px]" aria-hidden="true"></i>
@@ -1437,24 +1437,10 @@ echo <span class="text-emerald-300">"QUOTA_SET:$CLIENT_IP:$QUOTA_BYTES"</span> |
             </div>
             <div class="overflow-hidden">
               <div class="text-[10px] font-mono text-cyan-400 font-bold uppercase tracking-wider flex items-center gap-2">
-                <span data-i18n="contact_primary_email_label">Primary Email</span>
+                <span data-i18n="contact_primary_email_label">البريد الإلكتروني</span>
                 <span class="text-[9px] bg-cyan-500/20 text-cyan-300 px-1.5 py-0.5 rounded font-bold" data-i18n="contact_primary_tag">الأساسي</span>
               </div>
               <div class="text-xs sm:text-sm font-semibold text-white group-hover:text-cyan-300 transition-colors break-all">shishtawyhima@gmail.com</div>
-            </div>
-          </a>
-
-          <!-- Engineering Email (Second Email) -->
-          <a href="mailto:elshishtawy.dev@gmail.com" class="glass-panel p-5 flex items-center gap-4 hover:border-purple-500/30 transition-all group bento-reveal">
-            <div class="icon-box icon-box-purple flex-shrink-0">
-              <i class="fas fa-at text-purple-400" aria-hidden="true"></i>
-            </div>
-            <div class="overflow-hidden">
-              <div class="text-[10px] font-mono text-purple-400 font-bold uppercase tracking-wider flex items-center gap-2">
-                <span data-i18n="contact_eng_email_label">Engineering Email</span>
-                <span class="text-[9px] bg-purple-500/20 text-purple-300 px-1.5 py-0.5 rounded font-bold" data-i18n="contact_eng_tag">المهندس والعمل</span>
-              </div>
-              <div class="text-xs sm:text-sm font-semibold text-white group-hover:text-purple-300 transition-colors break-all">elshishtawy.dev@gmail.com</div>
             </div>
           </a>
 
@@ -1464,8 +1450,8 @@ echo <span class="text-emerald-300">"QUOTA_SET:$CLIENT_IP:$QUOTA_BYTES"</span> |
               <i class="fas fa-phone text-emerald-400" aria-hidden="true"></i>
             </div>
             <div>
-              <div class="text-[10px] font-mono text-slate-400 uppercase tracking-wider" data-i18n="contact_call">Primary Mobile / Call</div>
-              <div class="text-xs sm:text-sm font-semibold text-white group-hover:text-emerald-300 transition-colors">+20 122 307 0571</div>
+              <div class="text-[10px] font-mono text-slate-400 uppercase tracking-wider" data-i18n="contact_call">اتصال مباشر / هاتف</div>
+              <div class="text-xs sm:text-sm font-semibold text-white group-hover:text-emerald-300 transition-colors font-mono" dir="ltr">+20 122 307 0571</div>
             </div>
           </a>
 
@@ -1475,8 +1461,8 @@ echo <span class="text-emerald-300">"QUOTA_SET:$CLIENT_IP:$QUOTA_BYTES"</span> |
               <i class="fas fa-location-dot text-purple-400" aria-hidden="true"></i>
             </div>
             <div>
-              <div class="text-[10px] font-mono text-slate-400 uppercase tracking-wider" data-i18n="contact_location_title">Location &amp; Birthplace</div>
-              <div class="text-xs sm:text-sm font-semibold text-white" data-i18n="contact_location">المحلة الكبرى (بلد الولادة ومسقط الرأس) · القاهرة والمنصورة، مصر</div>
+              <div class="text-[10px] font-mono text-slate-400 uppercase tracking-wider" data-i18n="contact_location_title">الموقع ومسقط الرأس</div>
+              <div class="text-xs sm:text-sm font-semibold text-white" data-i18n="contact_location">المحلة الكبرى، الغربية، مصر</div>
             </div>
           </div>
 
@@ -1529,27 +1515,19 @@ echo <span class="text-emerald-300">"QUOTA_SET:$CLIENT_IP:$QUOTA_BYTES"</span> |
                 <span data-i18n="contact_wa_btn">محادثة واتساب فورية</span>
               </a>
 
-              <!-- Email 1 CTA -->
-              <a href="mailto:shishtawyhima@gmail.com" class="magnetic-btn btn-outline py-3 px-5 text-xs font-bold w-full sm:w-auto flex items-center justify-center gap-2 hover:border-cyan-400" aria-label="Send email to shishtawyhima@gmail.com" title="shishtawyhima@gmail.com">
+              <!-- Email CTA -->
+              <a href="mailto:shishtawyhima@gmail.com" class="magnetic-btn btn-outline py-3 px-6 text-xs font-bold w-full sm:w-auto flex items-center justify-center gap-2 hover:border-cyan-400" aria-label="Send email to shishtawyhima@gmail.com" title="shishtawyhima@gmail.com">
                 <i class="fas fa-envelope text-cyan-400 text-xs" aria-hidden="true"></i>
-                <span>shishtawyhima@gmail.com</span>
-              </a>
-
-              <!-- Email 2 CTA (Engineering) -->
-              <a href="mailto:elshishtawy.dev@gmail.com" class="magnetic-btn btn-outline py-3 px-5 text-xs font-bold w-full sm:w-auto flex items-center justify-center gap-2 hover:border-purple-400" aria-label="Send email to elshishtawy.dev@gmail.com" title="elshishtawy.dev@gmail.com">
-                <i class="fas fa-at text-purple-400 text-xs" aria-hidden="true"></i>
-                <span>elshishtawy.dev@gmail.com</span>
+                <span data-i18n="contact_email_btn">إرسال بريد إلكتروني</span>
               </a>
             </div>
 
             <div class="text-[11px] font-mono text-slate-400 mt-8 flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
-              <span><i class="fas fa-phone text-emerald-400 ml-1 mr-1"></i> 01223070571</span>
+              <span><i class="fas fa-phone text-emerald-400 ml-1 mr-1"></i> <span dir="ltr">01223070571</span></span>
               <span>·</span>
               <span><i class="fas fa-envelope text-cyan-400 ml-1 mr-1"></i> shishtawyhima@gmail.com</span>
               <span>·</span>
-              <span><i class="fas fa-at text-purple-400 ml-1 mr-1"></i> elshishtawy.dev@gmail.com</span>
-              <span>·</span>
-              <span><i class="fas fa-map-marker-alt text-rose-400 ml-1 mr-1"></i> المحلة الكبرى (بلد الولادة) · مصر</span>
+              <span><i class="fas fa-map-marker-alt text-rose-400 ml-1 mr-1"></i> المحلة الكبرى، الغربية، مصر</span>
             </div>
           </div>
         </div>
