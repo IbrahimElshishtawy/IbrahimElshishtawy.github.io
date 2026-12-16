@@ -110,18 +110,9 @@ const PROJECTS_DATA = {
     repoLink: "",
     repoLabel: "",
     accentColor: "#8b5cf6",
-    mockupType: "hardware",
-    image: "assets/assets/openwrt_manager.jpg",
-    gallery: [
-      {
-        src: "assets/assets/openwrt_manager.jpg",
-        title: "Internet Quota Monitoring Interface Concept",
-        titleAr: "واجهة مراقبة استهلاك باقات الإنترنت",
-        desc: "Software monitoring layer designed to work alongside hardware-dependent quota management components.",
-        descAr: "طبقة مراقبة برمجية تعمل بالتكامل مع مكونات العتاد لإدارة استهلاك الباقات.",
-        aspect: "desktop"
-      }
-    ],
+    mockupType: "concept",
+    image: "",
+    gallery: [],
     urlPreview: "Private / Under Development — Hardware Integration & Testing",
     contributionDetails: [
       "Developing software workflows for monitoring and managing internet package consumption.",
@@ -310,16 +301,8 @@ const PROJECTS_DATA = {
     repoLabel: "GitHub Profile",
     accentColor: "#10b981",
     mockupType: "mobile",
-    image: "assets/assets/animal.jpg",
+    image: "assets/assets/animal_connect_home.png",
     gallery: [
-      {
-        src: "assets/assets/animal.jpg",
-        title: "Animal Zone — Overview Showcase",
-        titleAr: "أنيمال زون — نظرة عامة على التطبيق",
-        desc: "Full-stack pet marketplace interface built with Flutter and BLoC.",
-        descAr: "واجهة سوق الحيوانات الأليفة المبنية بـ Flutter وBLoC.",
-        aspect: "desktop"
-      },
       {
         src: "assets/assets/animal_connect_home.png",
         title: "Animal Zone — Discovery & Home Feed",
@@ -417,16 +400,8 @@ const PROJECTS_DATA = {
     repoLabel: "GitHub Profile",
     accentColor: "#14b8a6",
     mockupType: "mobile",
-    image: "assets/assets/bostan.jpg",
+    image: "assets/assets/bostan_stats.png",
     gallery: [
-      {
-        src: "assets/assets/bostan.jpg",
-        title: "Bastan — Islamic Companion Overview",
-        titleAr: "بستان — الواجهة الرئيسية للتطبيق",
-        desc: "Offline-first Quran reading, Azkar, and daily worship tools.",
-        descAr: "قراءة القرآن الكريم والأذكار وأدوات العبادة اليومية بدون إنترنت.",
-        aspect: "desktop"
-      },
       {
         src: "assets/assets/bostan_stats.png",
         title: "Bastan — Reading & Activity Progress",
@@ -515,10 +490,10 @@ const PROJECTS_DATA = {
     repoLabel: "",
     accentColor: "#06b6d4",
     mockupType: "browser",
-    image: "assets/assets/pro_setup.jpg",
+    image: "assets/screenshots/pro-setup.jpg",
     gallery: [
       {
-        src: "assets/assets/pro_setup.jpg",
+        src: "assets/screenshots/pro-setup.jpg",
         title: "ProSetup Main Platform",
         titleAr: "منصة ProSetup الرئيسية",
         desc: "Live production website hosted on Firebase Hosting.",
@@ -565,9 +540,17 @@ const PROJECTS_DATA = {
     repoLabel: "",
     accentColor: "#8b5cf6",
     mockupType: "browser",
-    image: "",
-    gallery: [],
-    urlPreview: "cyberwise-eg.com",
+    image: "assets/screenshots/cyberwise.jpg",
+    gallery: [
+      {
+        src: "assets/screenshots/cyberwise.jpg",
+        title: "Cyberwise Official Website",
+        titleAr: "الموقع الرسمي لشركة Cyberwise",
+        desc: "Live production website of Cyberwise.",
+        descAr: "الموقع الرسمي المنشور لشركة Cyberwise.",
+        aspect: "desktop"
+      }
+    ],
     contributionDetails: [
       "Contributed to developing and updating the official Cyberwise company website.",
       "Collaborated across ongoing technical and business updates."
@@ -598,10 +581,10 @@ const PROJECTS_DATA = {
     repoLabel: "",
     accentColor: "#0ea5e9",
     mockupType: "browser",
-    image: "assets/assets/Aqar.jpg",
+    image: "assets/screenshots/aqar-el-masryeen.jpg",
     gallery: [
       {
-        src: "assets/assets/Aqar.jpg",
+        src: "assets/screenshots/aqar-el-masryeen.jpg",
         title: "Aqar El Masryeen — Overview",
         titleAr: "عقار المصريين — الواجهة الرئيسية",
         desc: "Real estate showcase interface.",
@@ -655,8 +638,8 @@ const PROJECTS_DATA = {
     repoLabel: "",
     accentColor: "#f97316",
     mockupType: "browser",
-    image: "",
-    gallery: [],
+    image: "assets/screenshots/kitchen-pro.jpg",
+    gallery: [{ src: "assets/screenshots/kitchen-pro.jpg", title: "Kitchen Pro Website", titleAr: "موقع Kitchen Pro", desc: "Live production website.", descAr: "الموقع الرسمي المنشور.", aspect: "desktop" }],
     urlPreview: "kitchen-pro-eg.web.app",
     contributionDetails: [
       "Built and published the Kitchen Pro business website tailored to its commercial structure."
@@ -687,8 +670,8 @@ const PROJECTS_DATA = {
     repoLabel: "",
     accentColor: "#eab308",
     mockupType: "browser",
-    image: "",
-    gallery: [],
+    image: "assets/screenshots/cobra-a6508.jpg",
+    gallery: [{ src: "assets/screenshots/cobra-a6508.jpg", title: "Cobra A6508 Website", titleAr: "موقع Cobra A6508", desc: "Live production website.", descAr: "الموقع الرسمي المنشور.", aspect: "desktop" }],
     urlPreview: "cobra-a6508.web.app",
     contributionDetails: [
       "Developed and launched the Cobra A6508 website aligned with client branding and business structure."
@@ -719,8 +702,8 @@ const PROJECTS_DATA = {
     repoLabel: "",
     accentColor: "#14b8a6",
     mockupType: "browser",
-    image: "",
-    gallery: [],
+    image: "assets/screenshots/tosel.jpg",
+    gallery: [{ src: "assets/screenshots/tosel.jpg", title: "Tosel Website", titleAr: "موقع Tosel", desc: "Live production website.", descAr: "الموقع الرسمي المنشور.", aspect: "desktop" }],
     urlPreview: "tosel.web.app",
     contributionDetails: [
       "Designed and implemented the Tosel web presence with responsive layout support."
