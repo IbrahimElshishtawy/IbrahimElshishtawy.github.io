@@ -193,7 +193,27 @@ function renderCaseStudy(data) {
   let mockupHTML = '';
   const firstImage = (gallery[0] && gallery[0].src) || data.image || '';
 
-  if (data.mockupType === 'browser' || data.mockupType === 'desktop') {
+  if (data.mockupType === 'concept' || !firstImage) {
+    mockupHTML = `
+      <div class="concept-blueprint-frame w-full max-w-2xl mx-auto p-6 sm:p-8">
+        <div class="concept-blueprint-grid" aria-hidden="true"></div>
+        <div class="relative z-10 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-white/10">
+            <span class="font-mono text-xs font-bold text-cyan-400 uppercase tracking-wider">${data.projectClass || 'PROJECT ARCHITECTURE'}</span>
+            <span class="status-chip status-chip-amber">${data.statusBadge || 'IN DEVELOPMENT'}</span>
+          </div>
+          <div class="space-y-3 text-left">
+            <h4 class="font-heading text-xl font-bold text-white">${isArabic ? (data.titleAr || data.title) : data.title}</h4>
+            <p class="text-sm text-slate-300 leading-relaxed">${isArabic ? (data.description || data.summary) : data.summary}</p>
+          </div>
+          <div class="pt-3 border-t border-white/10 text-xs font-mono text-slate-400">
+            <i class="fas fa-circle-info text-cyan-400 mr-1.5" aria-hidden="true"></i>
+            ${data.urlPreview || 'Pre-launch product development — screenshots not yet publicly published.'}
+          </div>
+        </div>
+      </div>
+    `;
+  } else if (data.mockupType === 'browser' || data.mockupType === 'desktop') {
     mockupHTML = `
       <div class="cyber-browser-mockup relative w-full aspect-[16/10] max-w-2xl mx-auto rounded-2xl border border-white/10 bg-[#070514]/90 shadow-2xl overflow-hidden backdrop-blur-xl flex flex-col group/browser" style="box-shadow: 0 25px 60px -15px rgba(0,0,0,0.85), 0 0 30px ${data.accentColor || '#06b6d4'}33;">
         
@@ -272,40 +292,40 @@ function renderCaseStudy(data) {
         <!-- Top status bar -->
         <div class="flex items-center justify-between px-5 py-3 border-b border-purple-500/20 bg-white/[0.02]">
           <div class="flex items-center gap-2">
-            <i class="fas fa-microchip text-purple-400"></i>
-            <span class="font-mono text-xs font-bold text-white">OPENWRT_SYSTEMS_ENGINEERING // TELEMETRY</span>
+            <i class="fas fa-microchip text-purple-400" aria-hidden="true"></i>
+            <span class="font-mono text-xs font-bold text-white">COTOA // QUOTA MANAGEMENT SYSTEM</span>
           </div>
-          <span class="cyber-badge cyber-badge-cyan text-[8px]"><i class="fas fa-circle text-[5px] mr-1 text-emerald-400 animate-ping"></i> ACTIVE REPO</span>
+          <span class="status-chip status-chip-purple text-[9px]">HARDWARE INTEGRATION &amp; TESTING</span>
         </div>
 
-        <!-- Real Systems Engineering Visual -->
+        <!-- Visual Frame -->
         <div class="relative flex-1 overflow-hidden bg-black/80 min-h-[260px] group/hwimg">
           <img src="${firstImage}" data-mockup-img="${data.id}" alt="${data.title}" class="w-full h-full object-cover object-center transition-transform duration-700 hover:scale-105 cursor-pointer" onclick="openProjectGallery('${data.id}', 0)" loading="lazy">
           <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent pointer-events-none"></div>
           <div class="absolute bottom-3 left-4 right-4 flex items-center justify-between text-xs font-mono">
-            <span class="text-white font-bold drop-shadow-lg">Router Firmware &amp; Telemetry</span>
+            <span class="text-white font-bold drop-shadow-lg">Software &amp; Hardware Integration</span>
             <button type="button" class="text-purple-300 bg-black/70 px-2.5 py-1 rounded border border-purple-500/30 font-bold hover:bg-purple-500/20 transition-colors flex items-center gap-1.5" onclick="openProjectGallery('${data.id}', 0)">
-              <i class="fas fa-search-plus"></i> ${isArabic ? 'تكبير' : 'Zoom HD'}
+              <i class="fas fa-search-plus" aria-hidden="true"></i> ${isArabic ? 'تكبير' : 'Zoom HD'}
             </button>
           </div>
         </div>
 
-        <!-- Architectural Component Breakdown -->
+        <!-- High-level non-confidential summary bar -->
         <div class="p-4 grid grid-cols-3 gap-3 border-t border-white/5 bg-[#070514]/90">
           <div class="p-2.5 rounded-xl bg-white/[0.03] border border-white/5">
-            <div class="text-[8px] text-slate-400 font-mono mb-0.5">ROUTER FIRMWARE</div>
-            <div class="text-[11px] font-black text-cyan-400 font-heading">OpenWrt OS</div>
-            <div class="text-[7.5px] text-slate-400 font-mono">iptables &amp; tc shaping</div>
+            <div class="text-[8px] text-slate-400 font-mono mb-0.5">DOMAIN</div>
+            <div class="text-[11px] font-bold text-cyan-400 font-heading">Network &amp; IoT</div>
+            <div class="text-[9px] text-slate-400 font-mono">Quota monitoring</div>
           </div>
           <div class="p-2.5 rounded-xl bg-white/[0.03] border border-white/5">
-            <div class="text-[8px] text-slate-400 font-mono mb-0.5">DAEMON SERVICE</div>
-            <div class="text-[11px] font-black text-purple-400 font-heading">Node.js Daemon</div>
-            <div class="text-[7.5px] text-slate-400 font-mono">WebSockets IPC</div>
+            <div class="text-[8px] text-slate-400 font-mono mb-0.5">STATUS</div>
+            <div class="text-[11px] font-bold text-purple-400 font-heading">Testing Phase</div>
+            <div class="text-[9px] text-slate-400 font-mono">Hardware integration</div>
           </div>
           <div class="p-2.5 rounded-xl bg-white/[0.03] border border-white/5">
-            <div class="text-[8px] text-slate-400 font-mono mb-0.5">CONTROLLER APP</div>
-            <div class="text-[11px] font-black text-amber-400 font-heading">Flutter Mobile</div>
-            <div class="text-[7.5px] text-slate-400 font-mono">Clean Architecture</div>
+            <div class="text-[8px] text-slate-400 font-mono mb-0.5">VISIBILITY</div>
+            <div class="text-[11px] font-bold text-slate-200 font-heading">Confidential</div>
+            <div class="text-[9px] text-slate-400 font-mono">Internal details private</div>
           </div>
         </div>
 

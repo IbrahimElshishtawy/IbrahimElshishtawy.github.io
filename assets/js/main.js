@@ -39,7 +39,12 @@ document.addEventListener('DOMContentLoaded', () => {
   // Initialize Structural Scroll Triggers & Visibility
   initScrollTimeline();
   initScrollHeader();
-  initPageVisibility();
+  initActiveNavObserver();
+  initCopyEmailButton();
+  initMobileModeToggle();
+  if (typeof initPageVisibility === 'function') {
+    initPageVisibility();
+  }
 
   // Initialize Premium Portfolio Opening Experience
   if (window.PortfolioIntroEngine && typeof window.PortfolioIntroEngine.init === 'function') {
@@ -200,6 +205,61 @@ function debounce(fn, delay = 100) {
   return (...args) => { clearTimeout(t); t = setTimeout(() => fn(...args), delay); };
 }
 
-window.addEventListener('resize', debounce(onWindowResize), { passive: true });
+window.addEventListener('resize', debounce(() => {
+  if (typeof onWindowResize === 'function') onWindowResize();
+}), { passive: true });
+
+/* ── ACTIVE NAVIGATION SCROLL-SPY ───────────────────────────── */
+function initActiveNavObserver() {
+  const navLinks = document.querySelectorAll('header nav a[data-section]');
+  if (!navLinks.length || !('IntersectionObserver' in window)) return;
+
+  const sections = Array.from(navLinks)
+    .map(link => document.getElementById(link.getAttribute('data-section')))
+    .filter(Boolean);
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = entry.target.id;
+        navLinks.forEach(link => {
+          link.classList.toggle('active-section', link.getAttribute('data-section') === id);
+        });
+      }
+    });
+  }, { rootMargin: '-30% 0px -55% 0px', threshold: 0.01 });
+
+  sections.forEach(sec => observer.observe(sec));
+}
+
+/* ── ONE-CLICK COPY EMAIL ───────────────────────────────────── */
+function initCopyEmailButton() {
+  const btn = document.getElementById('copy-email-btn');
+  const label = document.getElementById('copy-email-label');
+  if (!btn || !label) return;
+
+  btn.addEventListener('click', async () => {
+    const email = btn.getAttribute('data-email') || 'shishtawyhima@gmail.com';
+    const original = label.textContent;
+    try {
+      await navigator.clipboard.writeText(email);
+      label.textContent = document.documentElement.lang === 'ar' ? 'تم النسخ ✓' : 'Copied ✓';
+    } catch {
+      label.textContent = email;
+    }
+    setTimeout(() => { label.textContent = original; }, 2200);
+  });
+}
+
+/* ── MOBILE LIGHT/DARK MODE FORWARDING ──────────────────────── */
+function initMobileModeToggle() {
+  const mobileBtn = document.getElementById('mobile-mode-toggle-btn');
+  const desktopBtn = document.getElementById('mode-toggle-btn');
+  if (!mobileBtn || !desktopBtn) return;
+
+  mobileBtn.addEventListener('click', () => {
+    desktopBtn.click();
+  });
+}
 
 console.log('%c✅ Portfolio Engine Bootstrapped', 'color: #10b981; font-weight: bold;');

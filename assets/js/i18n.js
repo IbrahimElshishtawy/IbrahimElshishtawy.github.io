@@ -1,7 +1,7 @@
 /* ============================================================
    IBRAHIM ELSHISHTAWY — PORTFOLIO ENGINE
-   Multilingual Internationalization (i18n.js)
-   Bilingual System (Arabic RTL & English LTR)
+   Bilingual Internationalization (i18n.js)
+   English (LTR default) & Arabic (RTL)
    ============================================================ */
 
 'use strict';
@@ -9,174 +9,120 @@
 const I18N_TRANSLATIONS = {
   en: {
     lang_toggle: "AR",
-    nav_overview: "Overview",
-    nav_works: "Works",
-    nav_gallery: "Gallery",
-    nav_systems: "Systems",
-    nav_expertise: "Expertise",
+    nav_home: "Home",
+    nav_about: "About",
     nav_experience: "Experience",
-    nav_tools: "Tools",
+    nav_projects: "Projects",
+    nav_skills: "Skills",
+    nav_education: "Education",
     nav_contact: "Contact",
-    nav_cta: "Let's Talk",
+    nav_cv: "Download CV",
 
-    gallery_label: "PRODUCTION VISUALS & ALL SCREENSHOTS",
-    gallery_title: "All Projects Visual Showcase",
-    gallery_desc: "Direct high-resolution showcase displaying all 25+ application screens across mobile apps, web platforms, and systems firmware.",
-    gallery_filter_all: "All Screens (25)",
-    gallery_filter_mobile: "Flutter Mobile (16)",
-    gallery_filter_web: "Web Platforms (5)",
-    gallery_filter_systems: "Systems & Networks (4)",
-
-    hero_status: "OPEN FOR ENGINEERING ROLES &amp; CLIENT PROJECTS",
-    hero_eyebrow: "SOFTWARE ENGINEERING · MOBILE · SYSTEMS",
-    hero_headline_1: "Building Digital Products.",
-    hero_headline_2: "Engineering Connected Systems.",
-    hero_desc: "Ibrahim Elshishtawy — a software engineer working across mobile applications, modern web platforms, backend systems, and network-integrated solutions.",
+    hero_availability: "Tanta, Egypt · Open to Remote Opportunities & Relocation",
+    hero_role: "Flutter Developer | Mobile Software Engineer | Full-Stack Developer",
+    hero_statement: "Software engineer specializing in Flutter & Dart, Clean Architecture, scalable state management, REST API integration, and full-stack web & backend engineering with Node.js, PHP, and React.js.",
     hero_cta_work: "Explore My Work",
-    hero_cta_contact: "Contact Me",
+    hero_cta_cv: "Download My CV",
 
-    pillar_1_title: "Mobile Engineering",
-    pillar_1_desc: "Flutter &amp; Dart · Clean Architecture · Local-first DBs",
-    pillar_2_title: "Systems &amp; Networks",
-    pillar_2_desc: "OpenWrt Linux · iptables traffic management &amp; QoS",
-    pillar_3_title: "Technical Training",
-    pillar_3_desc: "Python education · Mentorship &amp; Curriculum Design",
-    pillar_4_title: "Web Platforms",
-    pillar_4_desc: "Next.js &amp; PHP · REST APIs · Responsive Interfaces",
+    about_kicker: "ABOUT ME · PROFESSIONAL SUMMARY",
+    about_title: "Engineering Scalable Mobile, Web & Backend Software",
+    about_lead: "Delivering production-quality applications across e-commerce, real estate, social platforms, and business systems.",
 
-    works_label: "VERIFIED PORTFOLIO · PRODUCTION &amp; RESEARCH",
-    works_title: "Featured Engineering Works",
-    works_desc: "Carefully engineered software systems spanning bilingual enterprise web, router firmware, education portals, and mobile applications with real project media.",
+    exp_kicker: "CAREER PROGRESSION · EXPERIENCE",
+    exp_title: "Professional Experience",
+    exp_lead: "Verified engineering roles spanning full-stack software development, web delivery, freelance mobile architecture, technical instruction, and formal Flutter training.",
 
-    filter_all: "All Work",
-    filter_mobile: "Mobile Apps (Flutter)",
-    filter_web: "Web Platforms",
-    filter_systems: "Systems &amp; Networks",
-    filter_education: "Education &amp; Training",
+    projects_kicker: "FEATURED WORK · EDITORIAL SHOWCASE",
+    projects_title: "Flagship & Featured Projects",
+    projects_lead: "Selected mobile applications, multi-vendor platforms, and hardware-integrated systems with transparent development statuses and verified stacks.",
 
-    subsystems_label: "APPLICATIONS &amp; SUBSYSTEMS SHOWCASE",
-    subsystems_title: "Curated Engineering Systems &amp; Prototypes",
-    subsystems_desc: "Specialized production-grade apps, EdTech systems, industrial monitoring, and creative tools built across Flutter, Node.js, and offline architecture.",
+    web_kicker: "WEB DEVELOPMENT PORTFOLIO",
+    web_title: "Live Business Websites & Platforms",
+    web_lead: "Production websites delivered across business domains for ProSetup and Cyberwise, presented in interactive browser frames with direct live links.",
 
-    systems_label: "SYSTEMS &amp; NETWORK ENGINEERING · ARCHITECTURE SHOWCASE",
-    systems_title: "OpenWrt WiFi Quota &amp; Bandwidth Manager",
-    systems_desc: "Beyond conventional application development, this systems project bridges low-level router firmware, Linux kernel packet filtering, background daemon communications, and a mobile management controller.",
+    other_kicker: "SECONDARY GALLERY",
+    other_title: "Other Projects",
+    other_lead: "Additional mobile and software builds across utility, social, healthcare, and interactive categories.",
 
-    expertise_label: "CORE COMPETENCIES · ARCHITECTURE &amp; STACK",
-    expertise_title: "Engineering Expertise",
-    expertise_desc: "Disciplined engineering skills grounded in working code, system boundaries, and verified development practices.",
+    skills_kicker: "TECHNICAL CAPABILITIES",
+    skills_title: "Technical Skills & Architecture",
+    skills_lead: "Structured across languages, mobile & web frameworks, state management, architectural patterns, cloud databases, and engineering tools.",
 
-    exp_label: "VERIFIED CONTRIBUTIONS · PROFESSIONAL JOURNEY",
-    exp_title: "Professional Milestones &amp; Experience",
-    exp_desc: "Accurate breakdown of professional client work, educational mentorship, open research repositories, and formal engineering training.",
+    edu_kicker: "ACADEMIC & LANGUAGE PROFILE",
+    edu_title: "Education & Languages",
+    edu_lead: "Computer science foundation, intensive mobile engineering training, and bilingual communication proficiency.",
 
-    contact_label: "AVAILABLE FOR WORK &amp; ENGINEERING CONTRACTS",
-    contact_title: "Initiate Engineering Collaboration",
-    contact_desc: "I am available for full-time software engineering roles, mobile development contracting, and systems consultation. Reach out directly via verified channels.",
-    contact_primary_email_label: "Official Email",
-    contact_primary_tag: "Primary",
-    contact_call: "Direct Call / Mobile",
-    contact_location_title: "Birthplace &amp; Location",
-    contact_location: "El Mahalla El Kubra, Gharbia, Egypt",
-    contact_verified_profiles: "Verified Profiles",
-    contact_badge: "Direct Communication Channel",
-    contact_card_title: "Start a Conversation",
-    contact_card_desc: "Whether you need a high-performance Flutter mobile application, an enterprise Next.js platform, or specialized systems integration, let's discuss your project requirements directly.",
-    contact_email_btn: "Send Direct Email",
-    contact_copy_btn: "Copy Address",
-    contact_wa_btn: "Direct WhatsApp Chat",
-
-    footer_rights: "All rights reserved. Built with semantic HTML5, Vanilla CSS &amp; Modern JS."
+    contact_kicker: "GET IN TOUCH",
+    contact_title: "Let's Build Something Reliable Together",
+    contact_lead: "Open to international remote roles, relocation opportunities, and serious software engineering collaborations across mobile, web, and backend systems.",
+    contact_email_btn: "Send Email",
+    contact_copy_btn: "Copy Email",
+    contact_cv_btn: "Download CV",
+    contact_wa_btn: "WhatsApp",
+    footer_rights: "© 2026 Ibrahim Elshishtawy · Flutter Developer | Mobile Software Engineer | Full-Stack Developer"
   },
 
   ar: {
     lang_toggle: "EN",
-    nav_overview: "الرئيسية",
-    nav_works: "المشاريع",
-    nav_gallery: "معرض الصور",
-    nav_systems: "الأنظمة",
-    nav_expertise: "الخبرات",
-    nav_experience: "المسار",
-    nav_tools: "التولز",
+    nav_home: "الرئيسية",
+    nav_about: "نبذة عني",
+    nav_experience: "الخبرات",
+    nav_projects: "المشاريع",
+    nav_skills: "المهارات",
+    nav_education: "التعليم",
     nav_contact: "تواصل معي",
-    nav_cta: "تحدث معي",
+    nav_cv: "السيرة الذاتية",
 
-    gallery_label: "لقطات الشاشة والمعرض البصري الكامل",
-    gallery_title: "معرض صور ولقطات المشاريع الكامل",
-    gallery_desc: "استعراض بصري شامل واحترافي لكافة شاشات وتطبيقات الموبايل ومنصات الويب بدقة عالية (25+ لقطة شاشة وتطبيق).",
-    gallery_filter_all: "كافة الشاشات (25)",
-    gallery_filter_mobile: "تطبيقات فلاتر (16)",
-    gallery_filter_web: "منصات الويب (5)",
-    gallery_filter_systems: "الأنظمة والشبكات (4)",
-
-    hero_status: "متاح لفرص العمل الهندسية ومشاريع التطوير",
-    hero_eyebrow: "هندسة البرمجيات · تطبيقات الموبايل · الأنظمة والشبكات",
-    hero_headline_1: "تطوير التطبيقات الرقمية.",
-    hero_headline_2: "وهندسة الأنظمة المتكاملة.",
-    hero_desc: "إبراهيم الشيشتاوي — مهندس برمجيات متخصص في تطوير تطبيقات الهاتف المحمول (Flutter)، منصات الويب الحديثة (Next.js & PHP)، وهندسة الشبكات والأنظمة المدمجة (OpenWrt).",
+    hero_availability: "طنطا، مصر · متاح للعمل عن بُعد والانتقال",
+    hero_role: "مطور فلاتر | مهندس برمجيات موبايل | مطور Full-Stack",
+    hero_statement: "مهندس برمجيات متخصص في Flutter وDart، والمعمارية النظيفة (Clean Architecture)، وإدارة الحالة، وتكامل REST APIs، وتطوير الويب والباك إند باستخدام Node.js وPHP وReact.js.",
     hero_cta_work: "استكشف أعمالي",
-    hero_cta_contact: "تواصل معي",
+    hero_cta_cv: "تحميل السيرة الذاتية",
 
-    pillar_1_title: "هندسة تطبيقات الموبايل",
-    pillar_1_desc: "فلاتر ودارت · معمارية برمجية نظيفة · قواعد بيانات محلية",
-    pillar_2_title: "الأنظمة والشبكات",
-    pillar_2_desc: "نظام OpenWrt · إدارة حركة الحزم بقواعد iptables",
-    pillar_3_title: "التدريب والتعليم التقني",
-    pillar_3_desc: "تدريس لغة بايثون · إعداد المناهج وتوجيه الطلاب",
-    pillar_4_title: "منصات الويب الحديثة",
-    pillar_4_desc: "Next.js و PHP · واجهات برمجية REST · تصميم متجاوب",
+    about_kicker: "نبذة مهنية",
+    about_title: "هندسة تطبيقات الموبايل والويب والأنظمة القابلة للتوسع",
+    about_lead: "تقديم حلول برمجية وتطبيقات عملية في قطاعات التجارة الإلكترونية، العقارات، المنصات الاجتماعية، وأنظمة الأعمال.",
 
-    works_label: "أعمال هندسية موثقة · مشاريع عملية وبحثية",
-    works_title: "أبرز الأعمال الهندسية والمشاريع",
-    works_desc: "أنظمة برمجية مصممة باحترافية تشمل منصات الويب ثنائية اللغة، أنظمة التحكم بالراوتر، منصات التعليم، وتطبيقات الموبايل المكتملة.",
+    exp_kicker: "المسار المهني والخبرات",
+    exp_title: "الخبرات العملية",
+    exp_lead: "خبرات موثقة في تطوير البرمجيات المتكاملة، تطوير مواقع الويب، تطبيقات الموبايل المستقلة، التدريس التقني، والتدريب المتخصص.",
 
-    filter_all: "كافة المشاريع",
-    filter_mobile: "تطبيقات الموبايل (Flutter)",
-    filter_web: "منصات الويب",
-    filter_systems: "الأنظمة والشبكات",
-    filter_education: "التعليم والتدريب",
+    projects_kicker: "أبرز المشاريع الهندسية",
+    projects_title: "المشاريع الرئيسية والمميزة",
+    projects_lead: "تطبيقات موبايل ومنصات متعددة البائعين وأنظمة متكاملة مع العتاد ببيانات وحالات تطوير دقيقة وموثقة.",
 
-    subsystems_label: "معرض الأنظمة والتطبيقات البرمجية",
-    subsystems_title: "الأنظمة التطبيقية والنماذج البرمجية",
-    subsystems_desc: "تطبيقات متخصصة في التكنولوجيا التعليمية، المراقبة الصناعية، وأدوات الإنتاجية مبنية بهيكلية برمجية نظيفة وتخزين محلي متقدم.",
+    web_kicker: "معرض تطوير الويب",
+    web_title: "مواقع ومنصات الأعمال المنشورة",
+    web_lead: "مواقع ويب فعلية منشورة عبر مجالات أعمال متنوعة لصالح ProSetup وCyberwise مع روابط مباشرة.",
 
-    systems_label: "هندسة الأنظمة والشبكات · استعراض المعمارية",
-    systems_title: "نظام إدارة كوتة وشبكات الواي فاي — OpenWrt",
-    systems_desc: "مشروع أنظمة هندسي يربط بين نواة نظام تشغيل الراوتر (Linux Kernel)، تصفية الحزم بـ iptables، خادم Node.js الخلفي، وتطبيق فلاتر على الموبايل.",
+    other_kicker: "معرض ثانوي",
+    other_title: "مشاريع أخرى",
+    other_lead: "مجموعة إضافية من التطبيقات البرمجية في مجالات الخدمات، المحادثات، الصحة، والتطبيقات التفاعلية.",
 
-    expertise_label: "الكفاءات التقنية · المكدس البرمجي والمعمارية",
-    expertise_title: "مجالات الخبرة الهندسية",
-    expertise_desc: "مهارات برمجية دقيقة قائمة على مشاريع حقيقية وفهم عميق لمعمارية النظم وتكامل البيانات.",
+    skills_kicker: "القدرات التقنية",
+    skills_title: "المهارات التقنية والمعمارية",
+    skills_lead: "مقسمة بوضوح إلى لغات البرمجة، أطر الموبايل والويب، إدارة الحالة، المعمارية، قواعد البيانات والسحابة، والأدوات الهندسية.",
 
-    exp_label: "المساهمات الموثقة · المسار والخبرات العملية",
-    exp_title: "المحطات المهنية والخبرات العملية",
-    exp_desc: "تفصيل موثق ودقيق للمشاريع المنفذة مع الشركات، التدريس والتدريب التقني، والأبحاث التطبيقية المفتوحة.",
+    edu_kicker: "التعليم واللغات",
+    edu_title: "التعليم واللغات",
+    edu_lead: "أساس أكاديمي في تكنولوجيا المعلومات، وتدريب مكثف في تطوير تطبيقات الموبايل، وإتقان للغتين العربية والإنجليزية.",
 
-    contact_label: "متاح لعقود العمل والتوظيف الهندسي",
-    contact_title: "بدء التعاون الهندسي والتوظيف",
-    contact_desc: "متاح لفرص العمل الدائمة، وتطوير التطبيقات التعاقدية، واستشارات الأنظمة. يمكنك التواصل معي مباشرة عبر القنوات المعتمدة.",
-    contact_primary_email_label: "البريد الإلكتروني",
-    contact_primary_tag: "الأساسي",
-    contact_call: "اتصال مباشر / هاتف",
-    contact_location_title: "الموقع ومسقط الرأس",
-    contact_location: "المحلة الكبرى، الغربية، مصر",
-    contact_verified_profiles: "الحسابات المعتمدة",
-    contact_badge: "قناة تواصل هندسية مباشرة",
-    contact_card_title: "بدء محادثة هندسية مباشرة",
-    contact_card_desc: "سواء كنت بحاجة إلى تطوير تطبيق موبايل فلاتر عالي الأداء، أو منصة ويب متطورة بـ Next.js، أو حلول شبكات وأنظمة مخصصة، يمكنك مراسلتي مباشرة عبر الإيميل أو الواتساب.",
+    contact_kicker: "تواصل معي",
+    contact_title: "لنعمل معاً على بناء برمجيات عالية الجودة",
+    contact_lead: "متاح لفرص العمل عن بُعد الدولية، والانتقال، ومشاريع هندسة البرمجيات عبر الموبايل والويب والباك إند.",
     contact_email_btn: "إرسال بريد إلكتروني",
     contact_copy_btn: "نسخ البريد",
-    contact_wa_btn: "محادثة فورية على واتساب",
-
-    footer_rights: "جميع الحقوق محفوظة. تم التطوير بأحدث معايير الويب HTML5 و CSS و JavaScript."
+    contact_cv_btn: "تحميل السيرة الذاتية",
+    contact_wa_btn: "واتساب",
+    footer_rights: "© 2026 إبراهيم الشيشتاوي · مطور فلاتر | مهندس برمجيات موبايل | مطور Full-Stack"
   }
 };
 
-/* ── CURRENT LANGUAGE STATE ── */
-let currentLang = localStorage.getItem('portfolio_lang') || 'ar';
+/* ── DEFAULT TO ENGLISH FOR INTERNATIONAL ENGINEERING PORTFOLIO ── */
+let currentLang = localStorage.getItem('portfolio_lang') || 'en';
 
 function applyLanguage(lang) {
-  currentLang = lang === 'en' ? 'en' : 'ar';
+  currentLang = lang === 'ar' ? 'ar' : 'en';
   localStorage.setItem('portfolio_lang', currentLang);
 
   document.documentElement.lang = currentLang;
@@ -185,7 +131,6 @@ function applyLanguage(lang) {
   const t = I18N_TRANSLATIONS[currentLang];
   if (!t) return;
 
-  // 1. Update elements with data-i18n
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const key = el.getAttribute('data-i18n');
     if (t[key]) {
@@ -193,76 +138,33 @@ function applyLanguage(lang) {
     }
   });
 
-  // 2. Update Language toggle button label
-  const langLabels = document.querySelectorAll('#lang-label, .lang-label');
-  langLabels.forEach(label => {
+  document.querySelectorAll('#lang-label, .lang-label').forEach(label => {
     label.textContent = t.lang_toggle;
   });
 
-  // 3. Toggle CSS class on body for specific RTL tweaks
-  if (currentLang === 'ar') {
-    document.body.classList.add('rtl-mode');
-  } else {
-    document.body.classList.remove('rtl-mode');
-  }
+  document.body.classList.toggle('rtl-mode', currentLang === 'ar');
 
-  // 4. Translate all Flagship & Mini Project cards dynamically
-  if (typeof PROJECTS_DATA !== 'undefined') {
-    document.querySelectorAll('[data-project]').forEach(card => {
-      const pId = card.getAttribute('data-project');
-      const pData = PROJECTS_DATA[pId];
-      if (!pData) return;
-
-      const titleEl = card.querySelector('h3');
-      const descEl = card.querySelector('p');
-      const ctaEl = card.querySelector('.project-cta');
-
-      if (currentLang === 'ar') {
-        if (titleEl && pData.titleAr) titleEl.textContent = pData.titleAr;
-        if (descEl && (pData.description || pData.summary)) descEl.textContent = pData.description || pData.summary;
-        if (ctaEl) {
-          ctaEl.innerHTML = 'عرض تفاصيل المشروع <i class="fas fa-chevron-left text-[9px] mr-1 group-hover:-translate-x-1 transition-transform" aria-hidden="true"></i>';
-        }
-      } else {
-        if (titleEl && pData.title) titleEl.textContent = pData.title;
-        if (descEl && (pData.summary || pData.description)) descEl.textContent = pData.summary || pData.description;
-        if (ctaEl) {
-          ctaEl.innerHTML = 'Explore Case Study <i class="fas fa-chevron-right text-[9px] ml-1 group-hover:translate-x-1 transition-transform" aria-hidden="true"></i>';
-        }
-      }
-    });
-  }
-
-  // 5. Re-render Visual Screenshots Gallery if present
-  if (typeof initVisualGallery === 'function') {
-    initVisualGallery();
-  }
-
-  // 6. Re-render active Case Study Overlay if open
+  // Re-render active case study overlay if open
   const overlay = document.getElementById('case-study-overlay');
   if (overlay && overlay.classList.contains('active') && typeof renderCaseStudy === 'function') {
-    const activeId = window.currentActiveCaseStudyId || document.querySelector('.project-card.active-open, [data-project].active-open')?.getAttribute('data-project');
-    if (activeId && PROJECTS_DATA?.[activeId]) {
+    const activeId = window.currentActiveCaseStudyId;
+    if (activeId && typeof PROJECTS_DATA !== 'undefined' && PROJECTS_DATA[activeId]) {
       renderCaseStudy(PROJECTS_DATA[activeId]);
     }
   }
 }
 
 function initLanguageSwitcher() {
-  const toggleBtns = document.querySelectorAll('#lang-toggle-btn, .lang-toggle-btn');
-  toggleBtns.forEach(btn => {
+  document.querySelectorAll('#lang-toggle-btn, .lang-toggle-btn').forEach(btn => {
     btn.addEventListener('click', (e) => {
       e.preventDefault();
-      const newLang = currentLang === 'ar' ? 'en' : 'ar';
-      applyLanguage(newLang);
+      applyLanguage(currentLang === 'en' ? 'ar' : 'en');
     });
   });
 
-  // Initialize on load
   applyLanguage(currentLang);
 }
 
-// Auto init on DOMContentLoaded
 if (document.readyState === 'loading') {
   document.addEventListener('DOMContentLoaded', initLanguageSwitcher);
 } else {
@@ -271,7 +173,3 @@ if (document.readyState === 'loading') {
 
 window.applyLanguage = applyLanguage;
 window.I18N_TRANSLATIONS = I18N_TRANSLATIONS;
-
-if (typeof module !== 'undefined' && module.exports) {
-  module.exports = { I18N_TRANSLATIONS, applyLanguage };
-}

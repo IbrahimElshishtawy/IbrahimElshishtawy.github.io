@@ -24,6 +24,9 @@ function fadeOutPreloader() {
 
 function triggerEntranceReveal() {
   if (typeof gsap === 'undefined') return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    return;
+  }
 
   const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
 
@@ -56,6 +59,9 @@ function triggerEntranceReveal() {
 /* ── GSAP SCROLL TRIGGERS ────────────────────────────────────── */
 function setupScrollTriggers() {
   if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    return;
+  }
 
   gsap.registerPlugin(ScrollTrigger);
 
