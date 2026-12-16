@@ -154,10 +154,10 @@ function renderCaseStudy(data) {
                   <div class="relative overflow-hidden rounded-xl bg-black/60 mb-4 ${isMobile ? 'aspect-[9/13] flex items-center justify-center p-3' : 'aspect-[16/10]'}">
                     ${isMobile ? `
                       <div class="iphone-mini-frame w-full max-w-[210px] h-full rounded-[20px] border-[2px] border-white/10 bg-black overflow-hidden shadow-xl group-hover/screen:border-cyan-400/50 transition-colors">
-                        <img src="${img.src}" alt="${imgTitle}" class="w-full h-full object-cover object-top group-hover/screen:scale-105 transition-transform duration-500" loading="lazy">
+                        <img src="${img.src}" alt="${imgTitle}" class="w-full h-full object-cover object-top" loading="lazy">
                       </div>
                     ` : `
-                      <img src="${img.src}" alt="${imgTitle}" class="w-full h-full object-cover object-top group-hover/screen:scale-105 transition-transform duration-500" loading="lazy">
+                      <img src="${img.src}" alt="${imgTitle}" class="w-full h-full object-cover object-top" loading="lazy">
                     `}
                     <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 group-hover/screen:opacity-90 transition-opacity"></div>
                     <div class="absolute bottom-3 right-3 left-3 flex items-center justify-between text-[10px] font-mono">
@@ -300,7 +300,7 @@ function renderCaseStudy(data) {
 
         <!-- Visual Frame -->
         <div class="relative flex-1 overflow-hidden bg-black/80 min-h-[260px] group/hwimg">
-          <img src="${firstImage}" data-mockup-img="${data.id}" alt="${data.title}" class="w-full h-full object-cover object-center transition-transform duration-700 hover:scale-105 cursor-pointer" onclick="openProjectGallery('${data.id}', 0)" loading="lazy">
+          <img src="${firstImage}" data-mockup-img="${data.id}" alt="${data.title}" class="w-full h-full object-cover object-center cursor-pointer" onclick="openProjectGallery('${data.id}', 0)" loading="lazy">
           <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent pointer-events-none"></div>
           <div class="absolute bottom-3 left-4 right-4 flex items-center justify-between text-xs font-mono">
             <span class="text-white font-bold drop-shadow-lg">Software &amp; Hardware Integration</span>
