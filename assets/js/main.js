@@ -111,8 +111,12 @@ function initContactInquiryForm() {
   const errMsg = document.getElementById('err-message');
   const feedback = document.getElementById('inquiry-feedback');
   const copyBtn = document.getElementById('copy-inquiry-btn');
+  const submitBtn = document.getElementById('inquiry-submit-btn');
+  const submitIcon = document.getElementById('inquiry-submit-icon');
+  const submitLabel = document.getElementById('inquiry-submit-label');
 
   const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  const FORMSUBMIT_ENDPOINT = 'https://formsubmit.co/ajax/shishtawyhima@gmail.com';
 
   function validate() {
     let valid = true;
@@ -142,7 +146,7 @@ function initContactInquiryForm() {
     const message = msgEl.value.trim();
     const subject = `[Portfolio Inquiry] ${type} — ${name}`;
     const body = `Name: ${name}\nEmail: ${email}\nInquiry Type: ${type}\n\nMessage:\n${message}`;
-    return { subject, body };
+    return { name, email, type, message, subject, body };
   }
 
   function showFeedback(html, isSuccess) {
@@ -153,21 +157,65 @@ function initContactInquiryForm() {
     feedback.innerHTML = html;
   }
 
-  form.addEventListener('submit', (e) => {
+  function setSendingState(isSending) {
+    if (!submitBtn || !submitLabel || !submitIcon) return;
+    submitBtn.disabled = isSending;
+    submitBtn.style.opacity = isSending ? '0.7' : '1';
+    submitBtn.style.pointerEvents = isSending ? 'none' : 'auto';
+    submitLabel.textContent = isSending ? 'Sending...' : 'Send Inquiry Directly';
+    submitIcon.className = isSending
+      ? 'fas fa-spinner fa-spin text-cyan-400'
+      : 'fas fa-paper-plane text-cyan-400';
+  }
+
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
     if (!validate()) {
       showFeedback('Please fix the highlighted fields above before sending your inquiry.', false);
       return;
     }
 
-    const { subject, body } = buildPayload();
-    const mailtoUrl = `mailto:shishtawyhima@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    window.location.href = mailtoUrl;
+    const { name, email, type, message, subject } = buildPayload();
+    setSendingState(true);
 
-    showFeedback(
-      '<strong>Email client opened with your structured inquiry.</strong> If your browser did not open a mail app, click <em>Copy Formatted Inquiry</em> and send it directly to <code>shishtawyhima@gmail.com</code>.',
-      true
-    );
+    try {
+      const response = await fetch(FORMSUBMIT_ENDPOINT, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify({
+          name,
+          email,
+          _replyto: email,
+          inquiry_type: type,
+          message,
+          _subject: subject,
+          _template: 'table',
+          _captcha: 'false'
+        })
+      });
+
+      const result = await response.json().catch(() => ({}));
+
+      if (response.ok && (result.success === 'true' || result.success === true || !result.message?.toLowerCase().includes('error'))) {
+        form.reset();
+        showFeedback(
+          '<strong>Inquiry sent successfully!</strong> Your message has been delivered directly to <code>shishtawyhima@gmail.com</code>. Ibrahim will reply to your email soon.',
+          true
+        );
+      } else {
+        throw new Error(result.message || 'Delivery failed');
+      }
+    } catch {
+      showFeedback(
+        'Could not send automatically right now (network or mail relay blocked). Please click <em>Copy Formatted Inquiry</em> or email <a href="mailto:shishtawyhima@gmail.com" class="underline text-cyan-300">shishtawyhima@gmail.com</a> directly.',
+        false
+      );
+    } finally {
+      setSendingState(false);
+    }
   });
 
   if (copyBtn) {
