@@ -3,6 +3,11 @@
    Company-Style Multi-Section Design System (portfolio-upgrade.css)
    ============================================================ */
 
+/* Prevent horizontal overflow without breaking position:fixed or hash scrolling */
+html, body {
+  overflow-x: clip !important;
+}
+
 /* ── ACCESSIBILITY: SKIP LINK & FOCUS RINGS ─────────────── */
 .skip-to-content {
   position: fixed;
